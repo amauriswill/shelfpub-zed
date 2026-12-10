@@ -1,0 +1,9 @@
+[package]
+name = "epub-engine"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+quick-xml = "0.37"
+serde = { version = "1", features = ["derive"] }
+zip = { version = "2.2", default-features = false, features = ["deflate"] }

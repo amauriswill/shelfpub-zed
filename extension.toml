@@ -1,0 +1,10 @@
+schema_version = 1
+id = "shelfpub-zed"
+name = "ShelfPub EPUB"
+version = "0.1.0"
+authors = ["Amauris Willmore <amauriswill@users.noreply.github.com>"]
+description = "Read, search, and export DRM-free EPUB books inside Zed via a lightweight Rust MCP context server."
+repository = "https://github.com/amauriswill/shelfpub-zed"
+
+[context_servers.shelfpub]
+name = "ShelfPub EPUB Reader"
