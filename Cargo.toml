@@ -3,6 +3,7 @@ members = [
   ".",
   "crates/epub-engine",
   "crates/shelfpub-mcp",
+  "crates/shelfpub-cli",
 ]
 resolver = "2"
 

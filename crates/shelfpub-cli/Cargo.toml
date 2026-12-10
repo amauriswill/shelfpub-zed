@@ -1,0 +1,11 @@
+[package]
+name = "shelfpub-cli"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "shelfpub-open"
+path = "src/main.rs"
+
+[dependencies]
+epub-engine = { path = "../epub-engine" }

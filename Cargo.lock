@@ -520,6 +520,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "shelfpub-cli"
+version = "0.1.0"
+dependencies = [
+ "epub-engine",
+]
+
+[[package]]
 name = "shelfpub-mcp"
 version = "0.1.0"
 dependencies = [
